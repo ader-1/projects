@@ -1,0 +1,13 @@
+# Downloaded data (anyone can re-download it by running the app)
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / tool folders
+.idea/
+.vscode/
+.claude/
